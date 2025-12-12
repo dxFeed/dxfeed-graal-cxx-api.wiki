@@ -51,13 +51,13 @@
   - Additional info: Sticky subscription / delayed subscription removal. The sticky subscription feature has been implemented to prevent subscription jitter 
     by allowing a delay before deleting a shared subscription after the last customer unsubscribes.
   - Additional parameters:
-    - 'com.devexperts.qd.impl.StickyScheduleMinDelay': Allows changes to the minimum delay between tasks for clearing subscriptions (default: 10)
-    - 'com.devexperts.qd.impl.StickySubscriptionLogInterval': Enables adjustment of the log interval for sticky subscription processing (default 30s)
+    - `com.devexperts.qd.impl.StickyScheduleMinDelay`: Allows changes to the minimum delay between tasks for clearing subscriptions (default: 10)
+    - `com.devexperts.qd.impl.StickySubscriptionLogInterval`: Enables adjustment of the log interval for sticky subscription processing (default 30s)
 - `dxpublisher.properties` - Path to dxPublisher properties file
 - `dxpublisher.address` - Publisher connection address
 - `dxpublisher.threadPoolSize` - Publisher thread pool size (default: number of processors)
-- `dxendpoint.eventTime` - Set this property to `true` to enable EventType::getEventTime() support. Use this property if you need to work with historical data coming from files
-  or from OnDemandService or writing data with times to file via DXPublisher using "tape:..." address.
+- `dxendpoint.eventTime` - Set this property to `true` to enable `EventType::getEventTime()` support. Use this property if you need to work with historical data coming from files
+  or from `OnDemandService` or writing data with times to file via `DXPublisher` using "tape:..." address.
 
 **Component: Application Info**
 - `com.devexperts.qd.dxlink.applicationVersion` - Application version for dxLink
