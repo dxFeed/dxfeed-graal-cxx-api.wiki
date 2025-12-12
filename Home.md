@@ -1,1 +1,1 @@
-- QD-and-dxFeed-Java-API-Project-Settings
+- [QD and dxFeed Java API Project Settings (System properties)](QD-and-dxFeed-Java-API-Project-Settings)
