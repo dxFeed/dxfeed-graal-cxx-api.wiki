@@ -46,7 +46,7 @@
 - `dxfeed.aggregationPeriod` - Data aggregation period (default: 0.1s)
 - `dxfeed.threadPoolSize` - Thread pool size (default: number of processors)
 - `dxfeed.qd.subscribe.ticker` - Permanent ticker subscription
-  - "dxfeed.qd.subscribe.<collector>" property with a value of "<records> <symbols>" can be defined in "dxfeed.properties"
+  - `dxfeed.qd.subscribe.<collector>` property with a value of "<records> <symbols>" can be defined in "dxfeed.properties"
   - Example: `dxfeed.qd.subscribe.ticker=Quote,Trade,Summary,Profile http://dxfeed.s3.amazonaws.com/masterdata/ipf/demo/mux-demo.ipf.zip`
   - See: [CXX Sample](https://github.com/dxFeed/dxfeed-graal-cxx-api/blob/b8fef7cd5dd54a24133b1a23a0fe6fcda980ec79/samples/cpp/Console/LastEventConsoleSample/src/main.cpp#L65)
 - `dxfeed.stickySubscriptionPeriod` - Defines a sticky subscription period in format of TimePeriod (ISO8601)
