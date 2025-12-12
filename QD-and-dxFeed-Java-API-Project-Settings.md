@@ -1,5 +1,3 @@
-## QD and dxFeed Java API Project Settings
-
 ### **1. Connection & Network Properties**
 
 **Component: QTP (QD Transport Protocol)**
